@@ -11,3 +11,9 @@ wheels/
 
 # macOS
 .DS_Store
+
+# IDE
+.vscode/
+
+# Playwright MCP artifacts
+.playwright-mcp/

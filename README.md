@@ -18,6 +18,7 @@ Built for systematically learning AI-collaborative test automation — starting 
 
 | 阶段 Stage | 靶场 Target | 重点 Focus |
 |:--:|---|---|
+| 0 | simplebank | Go HTTP + gRPC 双协议 API 自动化 / Go dual-protocol API automation |
 | 1 | waynboot-mall | API 自动化 + 四大中间件 / API automation + middleware |
 | 2 | juice-shop | UI E2E + 安全测试 / UI E2E + security |
 | 3 | mall | 企业级复用 / Enterprise-scale reuse |
@@ -29,5 +30,5 @@ Python 3.12+ · Pytest · Requests (API) · Playwright (UI) · Locust · Faker �
 
 ## 当前阶段 / Current Stage
 
-阶段 1 — waynboot-mall，聚焦 API 自动化体系搭建。
-Stage 1 — waynboot-mall, focused on building the API automation system.
+阶段 0+1 — simplebank + waynboot-mall 并行推进。
+Stage 0+1 — simplebank + waynboot-mall, building API automation in parallel.
