@@ -17,3 +17,5 @@ wheels/
 
 # Playwright MCP artifacts
 .playwright-mcp/
+docs/resume-project.md
+update_tree.py
